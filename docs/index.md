@@ -1,4 +1,4 @@
-# Estudios de vivienda: Bolivia — Aptología (1093 estudios)
+# Estudios de vivienda: Bolivia — Aptología (1094 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -937,6 +937,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Cochabamba (Bolivia) vs Santa Maria da Feira (Portugal): Santa Maria da Feira (Portugal) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-cochabamba-bo-vs-santa-maria-da-feira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cochabamba-bo-vs-santa-maria-da-feira-pt>
 - [Venta en Cochabamba (Bolivia) vs Tres de Febrero (Argentina): Cochabamba (Bolivia) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-cochabamba-bo-vs-tres-de-febrero-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cochabamba-bo-vs-tres-de-febrero-ar>
 - [Venta en Cochabamba (Bolivia) vs Vannes (Francia): Vannes (Francia) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-cochabamba-bo-vs-vannes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cochabamba-bo-vs-vannes-fr>
+- [Venta en Cochabamba (Bolivia) vs Vicente Pires (Brasil): Vicente Pires (Brasil) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-cochabamba-bo-vs-vicente-pires-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cochabamba-bo-vs-vicente-pires-br>
 - [Venta en Cochabamba (Bolivia) vs Villarrica (Chile): Villarrica (Chile) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-cochabamba-bo-vs-villarrica-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cochabamba-bo-vs-villarrica-cl>
 - [Venta en Cochabamba (Bolivia) vs Zaragoza (España): Zaragoza (España) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-cochabamba-bo-vs-zaragoza-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cochabamba-bo-vs-zaragoza-es>
 - [Venta en Cochabamba (Bolivia): Muyurina es el barrio más barato (US$ 86.000) y Tiquipaya el más caro (US$ 169.500) (diciembre de 2026)](barrios-mas-baratos-y-caros-venta-cochabamba-bolivia.md) — estudio: <https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cochabamba-bolivia>
