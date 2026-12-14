@@ -1,4 +1,4 @@
-# Estudios de vivienda: Bolivia — Aptología (1094 estudios)
+# Estudios de vivienda: Bolivia — Aptología (1095 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -986,6 +986,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en La Paz (Bolivia) vs Paulínia (Brasil): La Paz (Bolivia) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-paulinia-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-paulinia-br>
 - [Venta en La Paz (Bolivia) vs Peniche (Portugal): Peniche (Portugal) es 2,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-peniche-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-peniche-pt>
 - [Venta en La Paz (Bolivia) vs Pinamar (Argentina): Pinamar (Argentina) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-pinamar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-pinamar-ar>
+- [Venta en La Paz (Bolivia) vs Ponta Delgada (Portugal): Ponta Delgada (Portugal) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-ponta-delgada-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-ponta-delgada-pt>
 - [Venta en La Paz (Bolivia) vs Porto Alegre (Brasil): La Paz (Bolivia) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-porto-alegre-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-porto-alegre-br>
 - [Venta en La Paz (Bolivia) vs Póvoa de Varzim (Portugal): Póvoa de Varzim (Portugal) es 2,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-povoa-de-varzim-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-povoa-de-varzim-pt>
 - [Venta en La Paz (Bolivia) vs Reims (Francia): Reims (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-reims-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-reims-fr>
