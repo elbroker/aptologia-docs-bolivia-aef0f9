@@ -1,4 +1,4 @@
-# Estudios de vivienda: Bolivia — Aptología (1113 estudios)
+# Estudios de vivienda: Bolivia — Aptología (1114 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1014,6 +1014,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en La Paz (Bolivia) vs Tomelloso (España): La Paz (Bolivia) es 1,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-bolivia-aef0f9.readthedocs.io/es/latest/comparar-venta-la-paz-bo-vs-tomelloso-es) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-tomelloso-es>
 - [Venta en La Paz (Bolivia) vs Tondela (Portugal): Tondela (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-bolivia-aef0f9.readthedocs.io/es/latest/comparar-venta-la-paz-bo-vs-tondela-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-tondela-pt>
 - [Venta en La Paz (Bolivia) vs Valparaíso (Chile): La Paz (Bolivia) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-bolivia-aef0f9.readthedocs.io/es/latest/comparar-venta-la-paz-bo-vs-valparaiso-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-valparaiso-cl>
+- [Venta en La Paz (Bolivia) vs Vancouver (Canadá): Vancouver (Canadá) es 5,4 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-bolivia-aef0f9.readthedocs.io/es/latest/comparar-venta-la-paz-bo-vs-vancouver-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-vancouver-ca>
 - [Venta en La Paz (Bolivia) vs Villa la Angostura (Argentina): Villa la Angostura (Argentina) es 1,4 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-bolivia-aef0f9.readthedocs.io/es/latest/comparar-venta-la-paz-bo-vs-villa-la-angostura-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-villa-la-angostura-ar>
 - [Venta en La Paz (Bolivia) vs Zapallar (Chile): Zapallar (Chile) es 5,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-bolivia-aef0f9.readthedocs.io/es/latest/comparar-venta-la-paz-bo-vs-zapallar-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-zapallar-cl>
 - [Venta en La Paz (Bolivia): Los Pinos es el barrio más barato (US$ 121.500) y Calacoto el más caro (US$ 235.000) (diciembre de 2026)](https://aptologia-aptologia-docs-bolivia-aef0f9.readthedocs.io/es/latest/barrios-mas-baratos-y-caros-venta-la-paz-bolivia) — estudio: <https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-la-paz-bolivia>
