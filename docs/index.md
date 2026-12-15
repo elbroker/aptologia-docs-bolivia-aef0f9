@@ -1,4 +1,4 @@
-# Estudios de vivienda: Bolivia — Aptología (1744 estudios)
+# Estudios de vivienda: Bolivia — Aptología (1746 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1374,6 +1374,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en La Paz (Bolivia) vs Nîmes (Francia): Nîmes (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-nimes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-nimes-fr>
 - [Venta en La Paz (Bolivia) vs Odivelas (Portugal): Odivelas (Portugal) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-odivelas-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-odivelas-pt>
 - [Venta en La Paz (Bolivia) vs Oliveira do Bairro (Portugal): Oliveira do Bairro (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-oliveira-do-bairro-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-oliveira-do-bairro-pt>
+- [Venta en La Paz (Bolivia) vs Palencia (España): Palencia (España) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-palencia-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-palencia-es>
 - [Venta en La Paz (Bolivia) vs Palmela (Portugal): Palmela (Portugal) es 3,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-palmela-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-palmela-pt>
 - [Venta en La Paz (Bolivia) vs Paredes (Portugal): Paredes (Portugal) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-paredes-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-paredes-pt>
 - [Venta en La Paz (Bolivia) vs Paulínia (Brasil): La Paz (Bolivia) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-paulinia-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-paulinia-br>
@@ -1394,6 +1395,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en La Paz (Bolivia) vs Saskatoon (Canadá): Saskatoon (Canadá) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-saskatoon-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-saskatoon-ca>
 - [Venta en La Paz (Bolivia) vs Setúbal (Portugal): Setúbal (Portugal) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-setubal-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-setubal-pt>
 - [Venta en La Paz (Bolivia) vs São Bernardo do Campo (Brasil): La Paz (Bolivia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-sao-bernardo-do-campo-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-sao-bernardo-do-campo-br>
+- [Venta en La Paz (Bolivia) vs Sète (Francia): Sète (Francia) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-sete-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-sete-fr>
 - [Venta en La Paz (Bolivia) vs Temuco (Chile): Temuco (Chile) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-temuco-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-temuco-cl>
 - [Venta en La Paz (Bolivia) vs Tigre (Argentina): Tigre (Argentina) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-tigre-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-tigre-ar>
 - [Venta en La Paz (Bolivia) vs Tomelloso (España): La Paz (Bolivia) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-tomelloso-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-tomelloso-es>
