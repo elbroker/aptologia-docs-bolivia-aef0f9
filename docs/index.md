@@ -1,4 +1,4 @@
-# Estudios de vivienda: Bolivia — Aptología (1120 estudios)
+# Estudios de vivienda: Bolivia — Aptología (1122 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -936,6 +936,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Cochabamba (Bolivia) vs Paris (Francia): Paris (Francia) es 6,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-cochabamba-bo-vs-paris-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cochabamba-bo-vs-paris-fr>
 - [Venta en Cochabamba (Bolivia) vs Passo Fundo (Brasil): Cochabamba (Bolivia) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-cochabamba-bo-vs-passo-fundo-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cochabamba-bo-vs-passo-fundo-br>
 - [Venta en Cochabamba (Bolivia) vs Puchuncaví (Chile): Puchuncaví (Chile) es 4,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-cochabamba-bo-vs-puchuncavi-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cochabamba-bo-vs-puchuncavi-cl>
+- [Venta en Cochabamba (Bolivia) vs Pucón (Chile): Pucón (Chile) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-cochabamba-bo-vs-pucon-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cochabamba-bo-vs-pucon-cl>
 - [Venta en Cochabamba (Bolivia) vs Póvoa de Lanhoso (Portugal): Póvoa de Lanhoso (Portugal) es 3,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-cochabamba-bo-vs-povoa-de-lanhoso-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cochabamba-bo-vs-povoa-de-lanhoso-pt>
 - [Venta en Cochabamba (Bolivia) vs Ribeira Grande (Portugal): Ribeira Grande (Portugal) es 3,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-cochabamba-bo-vs-ribeira-grande-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cochabamba-bo-vs-ribeira-grande-pt>
 - [Venta en Cochabamba (Bolivia) vs Richmond (Canadá): Richmond (Canadá) es 5,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-cochabamba-bo-vs-richmond-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cochabamba-bo-vs-richmond-ca>
@@ -984,6 +985,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en La Paz (Bolivia) vs Lagoa (Algarve) (Portugal): Lagoa (Algarve) (Portugal) es 3,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-lagoa-algarve-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-lagoa-algarve-pt>
 - [Venta en La Paz (Bolivia) vs Las Toninas (Argentina): La Paz (Bolivia) es 4,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-las-toninas-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-las-toninas-ar>
 - [Venta en La Paz (Bolivia) vs Le Havre (Francia): Le Havre (Francia) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-le-havre-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-le-havre-fr>
+- [Venta en La Paz (Bolivia) vs Leiria (Portugal): Leiria (Portugal) es 2,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-leiria-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-leiria-pt>
 - [Venta en La Paz (Bolivia) vs Lima (Perú): Lima (Perú) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-lima-pe.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-lima-pe>
 - [Venta en La Paz (Bolivia) vs Lyon (Francia): Lyon (Francia) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-lyon-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-lyon-fr>
 - [Venta en La Paz (Bolivia) vs Madalena (Portugal): Madalena (Portugal) es 3,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-madalena-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-madalena-pt>
