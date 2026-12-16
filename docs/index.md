@@ -1,4 +1,4 @@
-# Estudios de vivienda: Bolivia — Aptología (1772 estudios)
+# Estudios de vivienda: Bolivia — Aptología (1773 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1424,6 +1424,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en La Paz (Bolivia) vs Tomelloso (España): La Paz (Bolivia) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-tomelloso-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-tomelloso-es>
 - [Venta en La Paz (Bolivia) vs Tondela (Portugal): Tondela (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-tondela-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-tondela-pt>
 - [Venta en La Paz (Bolivia) vs Toulon (Francia): Toulon (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-toulon-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-toulon-fr>
+- [Venta en La Paz (Bolivia) vs Troyes (Francia): La Paz (Bolivia) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-troyes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-troyes-fr>
 - [Venta en La Paz (Bolivia) vs Valparaíso (Chile): La Paz (Bolivia) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-valparaiso-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-valparaiso-cl>
 - [Venta en La Paz (Bolivia) vs Vancouver (Canadá): Vancouver (Canadá) es 5,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-vancouver-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-vancouver-ca>
 - [Venta en La Paz (Bolivia) vs Vila Nova de Famalicão (Portugal): Vila Nova de Famalicão (Portugal) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-vila-nova-de-famalicao-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-vila-nova-de-famalicao-pt>
