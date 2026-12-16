@@ -1,4 +1,4 @@
-# Estudios de vivienda: Bolivia — Aptología (1749 estudios)
+# Estudios de vivienda: Bolivia — Aptología (1750 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1390,6 +1390,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en La Paz (Bolivia) vs Salamanca (España): Salamanca (España) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-salamanca-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-salamanca-es>
 - [Venta en La Paz (Bolivia) vs San Lorenzo (Paraguay): La Paz (Bolivia) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-san-lorenzo-py.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-san-lorenzo-py>
 - [Venta en La Paz (Bolivia) vs San Martin de los Andes (Argentina): San Martin de los Andes (Argentina) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-san-martin-de-los-andes-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-san-martin-de-los-andes-ar>
+- [Venta en La Paz (Bolivia) vs San Vicente (Argentina): San Vicente (Argentina) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-san-vicente-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-san-vicente-ar>
 - [Venta en La Paz (Bolivia) vs Santa Fe capital (Argentina): La Paz (Bolivia) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-santa-fe-capital-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-santa-fe-capital-ar>
 - [Venta en La Paz (Bolivia) vs Santiago (Chile): Santiago (Chile) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-santiago-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-santiago-cl>
 - [Venta en La Paz (Bolivia) vs Santiago do Cacém (Portugal): Santiago do Cacém (Portugal) es 3,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-la-paz-bo-vs-santiago-do-cacem-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-la-paz-bo-vs-santiago-do-cacem-pt>
